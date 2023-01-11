@@ -15,8 +15,8 @@ Blockchain and cryptocurrency
 **System:** Pi Network
 
 **Company:** 
-Name: Pi Clover Corporation 
-Date of incorporation: 14/09/2022
+Name: Pi Clover Corporation /
+Date of incorporation: 14/09/2022 /
 Nation: Vietnam
 
 **Products**
