@@ -12,7 +12,7 @@ Along with the good direction of PCT—putting people first and treating artific
 **Industry**: 
 Blockchain and cryptocurrency
 
-**System:** Pi Network
+**System:** Pi Network -
 **Business Model**  Transaction processing / marketplace Commerce
 
 **Company:** 
