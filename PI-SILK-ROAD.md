@@ -34,7 +34,7 @@ Whitebook and roadmap:
 + Community [https://bom.so/JHwbmq ](Community)
 + Team     [https://bitly3s.com/h3gozq](Team)
 + Discord  [https://discord.gg/CSCGSAzq](Discord)
-+ Twitter  [https://twitter.com/PimarketApp?t=lm3BkXYZg4AhM44Jx4rSYw&s=09](Twitter)
++ Twitter  [https://tinyurl.com/2zbzppvm](Twitter)
 + Github   [https://github.com/pi-apps/SilkRoad](Github)
 
 **MAIN WEBSITE:** www.pisilkroad.com [https://pisilkroad.com/home.aspx](Website)
