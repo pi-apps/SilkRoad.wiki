@@ -1,6 +1,6 @@
 ![Logo](https://drive.google.com/file/d/1DShoDPlJGyWytSgrEsMfIC6s5XdVpztC/view?usp=sharing)
 
-PI SILK ROAD # WIKI
+PI SILK ROAD # WiKi
 
 **Overview**
 [Pisilkroad.com] is a third-party utility platform developed by Pioneers. Its goal is to create applications where Pi can be used to exchange goods and services. [Pisilkroad.com] is a multifunctional utility platform. As a data storage center, capable of sharing data and connecting data portals for customers, we are capable of integrating data into Web3
