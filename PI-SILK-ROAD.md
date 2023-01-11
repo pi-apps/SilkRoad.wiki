@@ -13,6 +13,7 @@ Along with the good direction of PCT—putting people first and treating artific
 Blockchain and cryptocurrency
 
 **System:** Pi Network
+**Business Model**  Transaction processing / marketplace Commerce
 
 **Company:** 
 Pi Clover Corporation /
