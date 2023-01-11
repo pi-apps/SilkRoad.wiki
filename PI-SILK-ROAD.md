@@ -29,13 +29,13 @@ Nation: Vietnam
 
 **Further Resources**
 Whitebook and roadmap: 
-+ [https://youtu.be/njINczah72E](Whitepaper)
-+ [ https://bom.so/xTmZv9](Roadmap)
-+ [https://bom.so/JHwbmq ](Community)
-+ [https://bitly3s.com/h3gozq](Team)
-+ [https://discord.gg/CSCGSAzq](Discord)
-+ [https://twitter.com/PimarketApp?t=lm3BkXYZg4AhM44Jx4rSYw&s=09](Twitter)
-+ [https://github.com/pi-apps/SilkRoad](Github)
++ Whitepaper  [https://youtu.be/njINczah72E](Whitepaper)
++ Roadmap  [ https://bom.so/xTmZv9](Roadmap)
++ Community [https://bom.so/JHwbmq ](Community)
++ Team     [https://bitly3s.com/h3gozq](Team)
++ Discord  [https://discord.gg/CSCGSAzq](Discord)
++ Twitter  [https://twitter.com/PimarketApp?t=lm3BkXYZg4AhM44Jx4rSYw&s=09](Twitter)
++ Github   [https://github.com/pi-apps/SilkRoad](Github)
 
 **MAIN WEBSITE:** www.pisilkroad.com [https://pisilkroad.com/home.aspx](Website)
 
